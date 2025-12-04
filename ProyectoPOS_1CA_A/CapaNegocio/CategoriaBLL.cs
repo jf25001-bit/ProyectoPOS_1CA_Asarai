@@ -15,7 +15,7 @@ namespace ProyectoPOS_1CA_A.CapaNegocio
         // DAL es la capa que accede directamente a SQL Server
 
 
-        // LISTAR
+        // CHAOMIN
 
         public DataTable Listar()
         {
